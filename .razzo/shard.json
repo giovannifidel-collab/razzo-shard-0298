@@ -1,0 +1,11 @@
+{
+    "shard_id":  "shard-0298",
+    "control_plane":  "giovannifidel-collab/pfarma-ci",
+    "collision_domain_lease_required":  true,
+    "idempotency_required":  true,
+    "state":  "PROVISIONED",
+    "exact_sha_required":  true,
+    "repository":  "giovannifidel-collab/razzo-shard-0298",
+    "schema":  "razzo.shard.v1",
+    "product_progress":  false
+}
